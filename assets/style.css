@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;background:#F2F4EA;color:#12321F;font-family:'Baloo Da 2','Noto Sans Bengali',system-ui,sans-serif;font-size:17px;line-height:1.5}
+a{color:#12321F}a:hover{color:#2E6B3C}
+button,input,select{font-family:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #2E6B3C;outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:20px 20px 88px;display:flex;flex-direction:column;gap:20px}
+.card{background:#fff;border-radius:28px;padding:26px}
+.inner{background:#F7F8F2;border-radius:20px}
+.row{display:flex;flex-wrap:wrap;gap:20px}
+.pill{border:0;border-radius:999px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.chip{font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.muted{color:#56685C}
+.t1{margin:0;font-size:clamp(32px,4.6vw,44px);font-weight:700;line-height:1.15}
+.h2{margin:0;font-size:22px;font-weight:700}
+.lead{margin:4px 0 0;font-size:18px;color:#3A4E41}
+.circ{display:flex;align-items:center;justify-content:center;flex:none}
+.note{margin:0;text-align:center;font-size:14px;color:#56685C}
+.in{border:2px solid #DCE1D3;border-radius:16px;padding:12px 14px;min-height:52px;font-size:18px;color:#12321F;background:#F7F8F2;width:100%}
+.alertbox{display:flex;gap:10px;background:#FFF1C2;color:#5E4400;border-radius:16px;padding:12px 14px;font-size:15px}
+ol,ul{list-style:none;margin:0;padding:0}
+.proto{position:fixed;left:16px;bottom:16px;z-index:20;background:#12321F;border-radius:999px;padding:4px;display:flex;gap:2px;box-shadow:0 8px 24px rgba(18,50,31,.25)}
+.proto a{color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;min-height:40px;display:flex;align-items:center}
+.proto a[aria-current]{background:#D4EE3C;color:#12321F}
+@media print{.proto{display:none}}
+@media (max-width:640px){.proto{display:none}}
+@media (max-width:640px){
+.wrap{padding:16px 14px 40px;gap:16px}
+.card{padding:20px;border-radius:24px}
+.hdr-loc,.hdr-prof{display:none!important}
+.hdr-nav{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;justify-content:space-between}
+.hdr-nav a{white-space:nowrap;padding:8px 12px!important;font-size:15px!important}
+}
